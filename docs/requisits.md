@@ -7,3 +7,4 @@ Data: dd/mm/aaaa
 ## 3. Criteris d'acceptació
 ## 4. Prioritats
 ## 5. Contrast amb l'especificació oficial
+ 
