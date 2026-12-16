@@ -51,9 +51,6 @@ Data: 09/12/2026
 
 ## 3. Criteris d'acceptació
 
-## 3. Criteris d'acceptació
-## 3. Criteris d'acceptació
-
 | Nº | Perfil | Història | Camí correcte | Camí d'error |
 | --- | --- | --- | --- | --- |
 | 1 | Visitant | Que se m'indiqui que cal crear un compte o iniciar sessió si intento marcar un article com a favorit | Donat que sóc un visitant, quan faig clic al cor d'un article, llavors l'acció es rebutja i se m'indica que he de crear un compte o iniciar sessió. | Donat que sóc un visitant, quan intento marcar un favorit, llavors el comptador de favorits de l'article no canvia. |
